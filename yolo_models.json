@@ -1,6 +1,6 @@
 {
   "version": "v8.4.0",
-  "last_updated": "2026-11-29T06:34:32Z",
+  "last_updated": "2026-11-30T07:15:20Z",
   "models": [
     {
       "name": "rtdetr-l",
