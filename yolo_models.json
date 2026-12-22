@@ -1,6 +1,6 @@
 {
   "version": "v8.4.0",
-  "last_updated": "2026-12-21T04:49:06Z",
+  "last_updated": "2026-12-22T06:02:46Z",
   "models": [
     {
       "name": "rtdetr-l",
@@ -437,6 +437,13 @@
       "file_size_mb": 61.8
     },
     {
+      "name": "yolo26l-ocr",
+      "version": "YOLO26",
+      "task": "Object Detection",
+      "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-ocr.pt",
+      "file_size_mb": 112.2
+    },
+    {
       "name": "yolo26l-pose",
       "version": "YOLO26",
       "task": "Pose Estimation",
@@ -672,7 +679,7 @@
       "version": "YOLO26",
       "task": "Object Detection",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-ocr.pt",
-      "file_size_mb": 42.6
+      "file_size_mb": 8.9
     },
     {
       "name": "yolo26n-pose",
@@ -791,7 +798,7 @@
       "version": "YOLO26",
       "task": "Object Detection",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-ocr.pt",
-      "file_size_mb": 56.6
+      "file_size_mb": 30.4
     },
     {
       "name": "yolo26s-pose",
@@ -904,6 +911,13 @@
       "task": "Instance Segmentation",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-objv1-seg.pt",
       "file_size_mb": 137.1
+    },
+    {
+      "name": "yolo26x-ocr",
+      "version": "YOLO26",
+      "task": "Object Detection",
+      "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-ocr.pt",
+      "file_size_mb": 245.6
     },
     {
       "name": "yolo26x-pose",
