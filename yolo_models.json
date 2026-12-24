@@ -1,6 +1,6 @@
 {
   "version": "v8.4.0",
-  "last_updated": "2026-12-23T05:27:25Z",
+  "last_updated": "2026-12-24T05:30:20Z",
   "models": [
     {
       "name": "rtdetr-l",
@@ -560,7 +560,7 @@
       "version": "YOLO26",
       "task": "Object Detection",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-ocr.pt",
-      "file_size_mb": 78.4
+      "file_size_mb": 78.5
     },
     {
       "name": "yolo26m-pose",
@@ -679,7 +679,7 @@
       "version": "YOLO26",
       "task": "Object Detection",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-ocr.pt",
-      "file_size_mb": 8.9
+      "file_size_mb": 9.0
     },
     {
       "name": "yolo26n-pose",
@@ -917,7 +917,7 @@
       "version": "YOLO26",
       "task": "Object Detection",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-ocr.pt",
-      "file_size_mb": 245.6
+      "file_size_mb": 245.7
     },
     {
       "name": "yolo26x-pose",
