@@ -1,6 +1,6 @@
 {
   "version": "v8.4.0",
-  "last_updated": "2026-12-29T06:33:38Z",
+  "last_updated": "2026-12-30T05:39:27Z",
   "models": [
     {
       "name": "rtdetr-l",
@@ -560,7 +560,7 @@
       "version": "YOLO26",
       "task": "Object Detection",
       "download_url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-ocr.pt",
-      "file_size_mb": 78.5
+      "file_size_mb": 78.4
     },
     {
       "name": "yolo26m-pose",
